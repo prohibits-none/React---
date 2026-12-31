@@ -6,7 +6,7 @@ const RightCard = (props) => {
   return (
     <div className=' z-10 shrink-0 overflow-hidden h-full w-54 rounded-4xl relative '>
       <RightCardImg img={props.img}/>
-      <RightCardContent />
+      <RightCardContent index={props.index} tag={props.tag} />
     </div>
   )
 }
